@@ -2,8 +2,8 @@ substitutions:
   name: "quinled_an_deca"
   friendly_name: "QuinLED-An-Deca"
   project_name: eugenk.quinled-an-deca
-  project_version: "2.0.0"
-  log_level: "ERROR"
+  project_version: "2.0.1"
+  log_level: "INFO"
   hidden_ssid: "false"
   entity_name_prefix: ""
   channel_name_infix: "Channel"
